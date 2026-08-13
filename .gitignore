@@ -1,0 +1,12 @@
+Data/
+
+__pycache__/
+*.py[cod]
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+dags/__pycache__
